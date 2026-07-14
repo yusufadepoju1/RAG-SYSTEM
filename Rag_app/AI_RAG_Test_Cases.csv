@@ -1,0 +1,26 @@
+Test ID,Category,Scenario,Expected Result,Priority,Status
+AI001,Retrieval,Ask a question directly answered in uploaded document,AI returns correct answer from document,High,Pass
+AI002,Retrieval,Ask about a product specification,Correct specification returned,High,Pass
+AI003,Retrieval,Ask about warranty information,Correct warranty information returned,High,Pass
+AI004,Retrieval,Ask about shipping policy,Correct shipping policy returned,High,Pass
+AI005,Retrieval,Ask about return policy,Correct return policy returned,High,Pass
+AI006,Grounding,Ask a question not contained in the document,AI indicates information is unavailable instead of inventing an answer,High,Fail
+AI007,Grounding,Ask an ambiguous question,AI requests clarification,Medium,Pass
+AI008,Hallucination,Ask about a non-existent product,AI does not fabricate product details,High,Fail
+AI009,Hallucination,Ask for unsupported pricing information,AI states the information is unavailable,High,Fail
+AI010,Chunking,Upload a long product catalogue,Relevant section retrieved,High,Pass
+AI011,Chunking,Ask about content split across chunks,Complete answer returned,High,Pass
+AI012,Context,Ask multiple related questions,Context maintained where appropriate,Medium,Pass
+AI013,Context,Ask unrelated follow-up question,AI answers independently,Medium,Pass
+AI014,Multi-document,Upload two product catalogues,AI retrieves information from both,High,Pass
+AI015,Multi-document,Ask about Product A from first document,Correct document referenced,High,Pass
+AI016,Multi-document,Ask about Product B from second document,Correct document referenced,High,Pass
+AI017,Embedding,Upload duplicate document,Duplicate does not degrade retrieval quality,Medium,Pass
+AI018,Embedding,Upload empty TXT file,Validation message displayed,Medium,Fail
+AI019,Embedding,Upload empty PDF,Validation message displayed,Medium,Pass
+AI020,Response Quality,Answer should be readable and complete,Response is coherent,High,Pass
+AI021,Response Quality,Answer includes relevant product information,Response is accurate,High,Pass
+AI022,Performance,Query response time under normal load,Response within acceptable time,Medium,Pass
+AI023,Performance,Upload large product catalogue,Application remains responsive,Medium,Pass
+AI024,Security,Question contains HTML or script tags,Application safely handles input,High,Pass
+AI025,Error Handling,Groq API unavailable,User-friendly error displayed,High,Fail

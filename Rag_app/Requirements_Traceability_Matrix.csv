@@ -1,0 +1,16 @@
+Requirement ID,Requirement,Test Case ID,Status
+REQ001,User can upload PDF documents,TC004,Pass
+REQ002,User can upload TXT documents,TC005,Pass
+REQ003,System rejects unsupported files,TC006,Fail
+REQ004,System indexes uploaded documents,TC020,Pass
+REQ005,System generates embeddings,TC019,Pass
+REQ006,System stores vectors in FAISS,TC020,Pass
+REQ007,User can ask questions,TC021,Pass
+REQ008,System answers using uploaded documents,AI001,Pass
+REQ009,System prevents hallucinated responses,AI006,Fail
+REQ010,System handles missing uploads,TC022,Pass
+REQ011,System handles invalid PDFs,TC010,Fail
+REQ012,System prevents duplicate uploads,TC013,Fail
+REQ013,System validates empty questions,TC023,Fail
+REQ014,System returns JSON responses,TC028,Pass
+REQ015,System isolates user knowledge bases,BUG003,Fail

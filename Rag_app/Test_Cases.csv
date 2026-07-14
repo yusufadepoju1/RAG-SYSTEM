@@ -1,0 +1,51 @@
+Test ID,Module,Scenario,Expected Result,Priority,Status
+TC001,Homepage,Open homepage,Homepage loads successfully,High,Pass
+TC002,Homepage,Navigate to Upload page,Upload page opens successfully,High,Pass
+TC003,Homepage,Navigate to Chat page,Chat page opens successfully,High,Pass
+TC004,Upload,Upload valid PDF,Document uploaded successfully,High,Pass
+TC005,Upload,Upload valid TXT file,Document uploaded successfully,High,Pass
+TC006,Upload,Upload unsupported DOCX file,Application rejects upload,High,Fail
+TC007,Upload,Upload JPG image,Application rejects upload,High,Fail
+TC008,Upload,Upload ZIP archive,Application rejects upload,High,Fail
+TC009,Upload,Upload empty PDF,Validation message displayed,High,Pass
+TC010,Upload,Upload corrupted PDF,Application handles error gracefully,High,Fail
+TC011,Upload,Upload password-protected PDF,Application displays friendly error,High,Fail
+TC012,Upload,Upload multiple PDFs sequentially,Documents indexed successfully,High,Pass
+TC013,Upload,Upload duplicate filename,Unique filename generated,Medium,Fail
+TC014,Upload,Upload file larger than allowed size,Validation message displayed,Medium,Fail
+TC015,Upload,No file selected,Validation message displayed,High,Pass
+TC016,Processing,Extract PDF text,Text extracted correctly,High,Pass
+TC017,Processing,Extract TXT content,Content extracted correctly,High,Pass
+TC018,Processing,Chunk large document,Chunks generated correctly,High,Pass
+TC019,Processing,Generate embeddings,Embeddings created successfully,High,Pass
+TC020,Processing,Store vectors in FAISS,Documents indexed successfully,High,Pass
+TC021,Chat,Ask valid question,Relevant answer returned,High,Pass
+TC022,Chat,Ask question before upload,Prompt to upload document displayed,High,Pass
+TC023,Chat,Ask empty question,Validation message displayed,Medium,Fail
+TC024,Chat,Ask unrelated question,Appropriate response returned,Medium,Pass
+TC025,Chat,Ask multiple questions consecutively,Responses returned successfully,High,Pass
+TC026,Chat,Refresh chat page,Application remains functional,Low,Pass
+TC027,Chat,Submit long question,Application processes request successfully,Medium,Pass
+TC028,Response,JSON response format,Valid JSON returned,High,Pass
+TC029,Response,HTTP status for successful request,Returns HTTP 200,High,Pass
+TC030,Response,HTTP status for invalid upload,Returns HTTP 400,High,Pass
+TC031,Files,Uploaded files listed on page,List updates correctly,Medium,Pass
+TC032,Files,Display uploaded filenames,Filenames displayed correctly,Medium,Pass
+TC033,Security,Upload executable file,Rejected,High,Fail
+TC034,Security,Upload malicious script file,Rejected,High,Fail
+TC035,Security,Attempt path traversal filename,Sanitized successfully,High,Pass
+TC036,Performance,Upload medium PDF,System responds within acceptable time,Medium,Pass
+TC037,Performance,Upload several documents,No application crash,High,Pass
+TC038,Compatibility,Chrome browser,Works correctly,Medium,Pass
+TC039,Compatibility,Firefox browser,Works correctly,Medium,Pass
+TC040,Compatibility,Edge browser,Works correctly,Medium,Pass
+TC041,Error Handling,Groq API unavailable,User-friendly error displayed,High,Fail
+TC042,Error Handling,Embedding generation failure,Error handled gracefully,High,Fail
+TC043,Error Handling,FAISS initialization failure,Error displayed,High,Fail
+TC044,Navigation,Return from Chat to Upload,Navigation works correctly,Low,Pass
+TC045,Usability,Upload page layout,Interface is user-friendly,Low,Pass
+TC046,Usability,Chat page layout,Interface is user-friendly,Low,Pass
+TC047,Regression,Upload after chat,Application still functions correctly,Medium,Pass
+TC048,Regression,Chat after second upload,Knowledge base updated successfully,High,Pass
+TC049,Regression,Restart application,System starts successfully,Medium,Pass
+TC050,Overall,Complete upload and chat workflow,Workflow completes successfully,High,Pass
